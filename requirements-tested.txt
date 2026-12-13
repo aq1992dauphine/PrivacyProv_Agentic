@@ -1,0 +1,7 @@
+# Versions present in the validation environment; regular installation uses pyproject.toml.
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+PyYAML==6.0.3
+# Optional figure generation was tested with matplotlib==3.10.8.
+# A running Neo4j instance was NOT available during validation.

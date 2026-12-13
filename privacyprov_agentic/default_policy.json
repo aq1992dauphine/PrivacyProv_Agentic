@@ -1,0 +1,41 @@
+{
+  "id": "asd-bounded-governance",
+  "version": "1.0.0",
+  "description": "Illustrative research policy, not clinical or legal advice.",
+  "roles": ["DataScientist", "DPO"],
+  "usages": ["research", "QA"],
+  "category_implications": {
+    "biometric": ["sensitive_personal_data"],
+    "health": ["sensitive_personal_data"],
+    "quasi_identifier": ["sensitive_personal_data"],
+    "pseudonymous_identifier": ["identifier"],
+    "identifier": ["sensitive_personal_data"],
+    "reidentification_risk": ["privacy_risk"]
+  },
+  "source_governance": {
+    "D": {"U": ["research", "QA"], "R": ["r_D"], "A": ["DataScientist", "DPO"]},
+    "N": {"U": ["research"], "R": ["r_N"], "A": ["DataScientist", "DPO"]}
+  },
+  "column_categories": {
+    "D": {"k": ["quasi_identifier"], "sid": ["pseudonymous_identifier"], "HR_norm": ["biometric"], "EDA_norm": ["biometric"], "ACC_norm": ["biometric"], "chall_behav": ["health"]},
+    "N": {"k": ["quasi_identifier"], "sid": ["pseudonymous_identifier"], "h": ["health"]}
+  },
+  "base_columns": ["k", "HR_norm", "EDA_norm", "ACC_norm", "chall_behav"],
+  "clinical_column": "h",
+  "left_link_columns": ["HR_norm", "EDA_norm", "ACC_norm"],
+  "join_policy": {
+    "id": "qi-clinical-linkage",
+    "key_category": "quasi_identifier",
+    "mint_categories": ["reidentification_risk"],
+    "restrict_roles_to": ["DPO"],
+    "scope": "retained_same_record_physiological_clinical_association"
+  },
+  "contract": {
+    "source_ids": ["D", "N"],
+    "operations": ["Read", "Project", "Join", "Save"],
+    "rights": {"D": ["read"], "N": ["read"]},
+    "allowed_join_keys": [["k"], ["sid"]],
+    "max_operations": 12,
+    "save_filenames": ["final.csv"]
+  }
+}

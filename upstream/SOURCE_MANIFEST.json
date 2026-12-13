@@ -1,0 +1,156 @@
+{
+  "source_archive_name": "PrivacyProv.zip",
+  "source_archive_sha256": "d30af5f252e4f683c5b984af030d16ea145ab5425f096f7cbf36896966e07bcd",
+  "original_files": [
+    {
+      "path": "privacyprov/__init__.py",
+      "sha256": "de72acf1fbeec95fce07142801bdb7696df4709d8d969c9b230b64d4d2a7bb5c",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/ASD/asd_operation_policies.json",
+      "sha256": "96c9dca1ba9b6b18dd06d5752e3e123607af1c94d016ea34cd4c256dd4ec1b7e",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/ASD/asd_privacy_annotations.json",
+      "sha256": "068aaf0279346ebbe6de20f7343605bb28890fb993d5ed29543103dd2029f71a",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/ASD/asd_workflow_instrumented.py",
+      "sha256": "717abe9c0623d64cfdf0f24f828ff7da8bdb158b16f1f05fa64ca6f2ada5a4dc",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/Census/census_instrumented.py",
+      "sha256": "aa9a0be26937208db10b7b60ab9b8fa3e08382d8f9dc6a8291493aca2fd6d418",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/Census/census_operation_policies.json",
+      "sha256": "d819f8d2e44b2aaff67b1d77837dd912c41d02c8973fb8ab0fb6ad53c1028d07",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/Census/census_privacy_annotations.json",
+      "sha256": "0c7eda5e685a524584002de8b73dea66831c12964cc74ce803e737fe9bb17db9",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/Comaps/compas_instrumented.py",
+      "sha256": "0ef7bf726032f4ce6701acf60ae689a15323b2ebcdecbee4c51a0457ecc93ad4",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/Comaps/compas_operation_policies.json",
+      "sha256": "f3f4afdc44d2d317747ffb867bf7ad579bbc1f25ffafbb7f519f0fe645efd294",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/Comaps/compas_privacy_annotations.json",
+      "sha256": "c7b1d09056b4d3014c634f81fbe8a261c83fd84dcbeca5e2c006e451d84088c6",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/German/german_instrumented.py",
+      "sha256": "59c091477e262af1fde66ac17894fc2e4d5cd6bcd7f48a8f23324cebd70a1c0a",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/German/german_operation_policies.json",
+      "sha256": "83865639e060cc3fe5f01598756674f51a565e9b3efcd755bb71627379d4c9a8",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/config/German/german_privacy_annotations.json",
+      "sha256": "63f5a217b7f4151e4b4bb8570f3ac8297a47fd825415ef9258024df5e10942a0",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/core/enums.py",
+      "sha256": "926ce2772c66db9a259f6b4fb6c72d48109022dbe28cff6999a0c9a1422b63bf",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/core/graph.py",
+      "sha256": "59d6b5cb0f78d14916f244f821c3bce8251352f3578483eb22f5655b24302a13",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/core/models.py",
+      "sha256": "723081245774dce4f224d1ea3fde531b369dd31d241c79d2bf41bcb9b84d659b",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/examples/asd_workflow_instrumented.py",
+      "sha256": "37f9041c0e010ed28782993ac6cf7e505dc4db7fe799b5dd6f7702aff1ac41be",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/examples/census_instrumented.py",
+      "sha256": "36a166c7c92b8658a5211cd9964de9dbf0daa984d699bc52098f6b87f1bf2913",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/examples/common.py",
+      "sha256": "77f44610663745a86cfb1bd9f7913e00347321ad5c7b712ce39e1a946c23852b",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/examples/compas_instrumented.py",
+      "sha256": "746d4ac87a18e9356951f2aa93bcd6e2cdb2246d2968131828aa9bab495d610a",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/examples/german_instrumented.py",
+      "sha256": "66aac38649bcbaa1537dbc90c31978b932740097a9e8665b44d79262307e3017",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/instrumentation/__init__.py",
+      "sha256": "51bb414df48f3aa4d7956813fc62768671f985cabce3c9c4b1d2f277cc120010",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/instrumentation/context.py",
+      "sha256": "435e84a98be87cfcb9c6090677172a49257f811d95969095ab9ab690cb40b682",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/privacy/__init__.py",
+      "sha256": "b058a6b8fb6da36db4cd40357504050b7a740bf44fc260d19366b3a504d0cc48",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/privacy/annotator.py",
+      "sha256": "b2ba17b0c0e911ec41bee3dfc61c2d31eaad0399b20e0523a6e8a7c6ce3fa8b7",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/privacy/loader.py",
+      "sha256": "2aec97ef66323846c447fee11d8c9d6642bf696431fc132558805755e71c83b8",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/privacy/models.py",
+      "sha256": "f64ef521efad02d06ba137695570a6c359b41de88234b5b4c9aceb03df777d72",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/privacy/ontology.py",
+      "sha256": "4aa099862fd1f2d2f4800fb62858142d00a335c4a03c5887ecc45a9d964e083e",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/privacy/operation_policy.py",
+      "sha256": "a1d16b1024594dab09182de205955d9c2dcc3a9ba9d9849ce038d3abfaa3ef52",
+      "unchanged": true
+    },
+    {
+      "path": "privacyprov/privacy/propagation_engine.py",
+      "sha256": "be6a94ad1a179e638634256c97fe5b38c6d95339cef1360147bdc2e50d22ca44",
+      "unchanged": true
+    }
+  ]
+}

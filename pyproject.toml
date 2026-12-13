@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privacyprov-agentic-experiments"
+version = "0.1.0"
+description = "Bounded agentic feature-preparation and reproducible privacy-provenance experiments"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0,<3", "scikit-learn>=1.3,<2", "PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+neo4j = ["neo4j>=5,<7"]
+plots = ["matplotlib>=3.7,<4"]
+
+[project.scripts]
+privacyprov-agentic = "privacyprov_agentic.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["privacyprov*", "privacyprov_agentic*"]
+
+[tool.setuptools.package-data]
+privacyprov_agentic = ["default_policy.json"]
+privacyprov = ["config/**/*.json"]
